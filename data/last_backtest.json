@@ -1,10 +1,15 @@
 {
-  "update_time": "2026-12-14 23:21",
+  "update_time": "2026-12-22 15:22",
   "data": {
-    "603163": {
-      "openPct": -7.08,
-      "lowPct": -8.04,
-      "closePct": -0.86
+    "601717": {
+      "openPct": -4.85,
+      "lowPct": -5.29,
+      "closePct": -2.67
+    },
+    "603043": {
+      "openPct": -3.33,
+      "lowPct": -4.99,
+      "closePct": -0.27
     }
   }
 }
